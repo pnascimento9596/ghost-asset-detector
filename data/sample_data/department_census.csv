@@ -1,0 +1,16 @@
+department,department_status,active_beds,equipment_count_benchmark_per_bed,high_risk_equipment_count,notes
+Emergency,Active,45,8,85,Level 1 Trauma Center
+ICU,Active,32,12,120,Medical and Surgical ICU combined
+NICU,Active,24,10,65,Level III NICU
+OR,Active,16,15,95,16 surgical suites
+PACU,Active,20,6,35,Post-Anesthesia Care Unit
+Med/Surg,Active,96,4,45,3 Med/Surg units combined
+Radiology,Active,0,0,40,Diagnostic imaging department
+Lab,Active,0,0,25,Clinical laboratory
+Cardiology,Active,28,8,55,Cardiac care and cath lab
+L&D,Active,18,8,40,Labor and Delivery
+Respiratory Therapy,Relocated,0,0,0,Relocated to North Pavilion 2nd floor - Jan 2023
+Endoscopy,Active,8,6,20,GI and bronchoscopy suites
+Sterile Processing,Active,0,0,8,Central sterile processing department
+Outpatient Clinic,Closed,0,0,0,Closed March 2023 - services moved to South Wing
+Biomedical Engineering,Active,0,0,5,Equipment repair and maintenance shop
